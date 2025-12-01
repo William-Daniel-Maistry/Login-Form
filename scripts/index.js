@@ -87,7 +87,7 @@ signUpForm.addEventListener('submit', (e) => {
     return;
   }
 
-  alert("Your account has been created successfully! You can now Log In using your account details");
+  alert("Your account has been created successfully! You can now Log In using your account details.");
 
   localStorage.setItem("username", signUpUsername);
   localStorage.setItem("password", signUpPassword);
@@ -96,3 +96,4 @@ signUpForm.addEventListener('submit', (e) => {
   signUpForm.style.display = "none";
   logInForm.style.display = "flex";
 });
+
