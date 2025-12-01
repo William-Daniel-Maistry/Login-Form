@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/index.js" defer></script>
+  </head>
+  <body>
+    <video autoplay loop muted playsinline preload="auto">
+      <source src="videos/bg-vid.mp4" type="video/mp4">
+    </video>
+
+    <div id="content-container">
+      <form id="logInForm">
+        <h1 class="center">Log in</h1>
+        <p class="center">Use your account details to log in.</p>
+        <label for="logInUsername">Username:</label>
+        <input type="text" id="logInUsername" placeholder="Username" required aria-required="true">
+        <label for="logInPassword">Password:</label>
+        <input type="password" id="logInPassword" placeholder="Password" required aria-required="true">
+        <button type="submit">Login</button>
+        <p class="center">Don't have an account? <span id="signUpInstead">Sign Up</span></p>
+      </form>
+
+      <form id="signUpForm">
+        <h1 class="center">Sign Up</h1>
+        <p class="center">Create your new account.</p>
+        <label for="signUpUsername">Username:</label>
+        <input type="text" id="signUpUsername" placeholder="Username" required aria-required="true">
+        <label for="signUpPassword">Password:</label>
+        <input type="password" id="signUpPassword" placeholder="Password" required aria-required="true">
+        <button type="submit">Sign Up</button>
+        <p class="center">Already have an account? <span id="logInInstead">Log in</span></p>
+      </form>
+    </div>
+  </body> 
+</html>
